@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PocketFlow — Chi tiêu thông minh trong 10 giây</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="pre-logo">
+      <div class="pre-dot"></div>
+      PocketFlow
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></span>
+    <a href="#why">Vấn đề</a>
+    <a href="#solution">Giải pháp</a>
+    <a href="#features">Tính năng</a>
+    <a href="#screens">Thiết kế</a>
+    <a href="#download">Prototype</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a class="nav-brand" href="#">
+      <div class="brand-icon"><i class="fas fa-wallet"></i></div>
+      PocketFlow
+    </a>
+    <div class="nav-links">
+      <a href="#why">Vấn đề</a>
+      <a href="#solution">Giải pháp</a>
+      <a href="#features">Tính năng</a>
+      <a href="#screens">Thiết kế</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn-ghost" href="#screens"><i class="fab fa-behance"></i> Behance</a>
+      <a class="btn-main" href="#download">Xem Prototype <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <i class="fas fa-mobile-alt"></i> Dự án Mobile Dev · Topic 4 · 2025
+        </div>
+        <h1>Ghi chi tiêu trong <span class="highlight">10 giây.</span><br />Sống nhẹ nhàng hơn.</h1>
+        <p class="hero-desc">PocketFlow giúp sinh viên và người lao động trẻ kiểm soát tài chính cá nhân — đơn giản,
+          nhanh, không áp lực. Nhập bằng ngôn ngữ tự nhiên, xem rõ chi tiêu, cảnh báo kịp lúc.</p>
+        <div class="hero-btns">
+          <a href="#download" class="btn-hero-primary">
+            <i class="fab fa-figma"></i> Mở Prototype Figma
+          </a>
+          <a href="#why" class="btn-hero-secondary">Tìm hiểu thêm <i class="fas fa-arrow-down"></i></a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <div class="trust-av"><i class="fas fa-graduation-cap"></i></div>
+            <div class="trust-av"><i class="fas fa-briefcase"></i></div>
+            <div class="trust-av"><i class="fas fa-motorcycle"></i></div>
+            <div class="trust-av"><i class="fas fa-sparkles"></i></div>
+          </div>
+          <div class="trust-text">Thiết kế cho <strong>sinh viên & người mới đi làm</strong> Việt Nam</div>
+        </div>
+      </div>
+      <!-- PHONE MOCKUP -->
+      <div class="hero-visual">
+        <div class="phone-outer">
+          <div class="float-card fc-left">
+            <div class="fc-icon"><i class="fas fa-bolt"></i></div>
+            <div class="fc-text">
+              <div class="fc-num">&lt; 10s</div>
+              <div class="fc-lbl">mỗi giao dịch</div>
+            </div>
+          </div>
+          <div class="float-card fc-right">
+            <div class="fc-icon"><i class="fas fa-bell"></i></div>
+            <div class="fc-text">
+              <div class="fc-num">Cảnh báo</div>
+              <div class="fc-lbl">kịp thời</div>
+            </div>
+          </div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-notch"></div>
+              <div class="phone-body">
+                <div class="ph-header">
+                  <div class="ph-greeting">Xin chào, <span>Minh <i class="fas fa-hand-peace"></i></span></div>
+                  <div class="ph-avatar"><i class="fas fa-smile-wink"></i></div>
+                </div>
+                <div class="ph-balance">
+                  <div class="ph-bal-label"><i class="fas fa-coins"></i> Còn lại tháng này</div>
+                  <div class="ph-bal-amount">1.240.000 ₫</div>
+                  <div class="ph-bal-sub">Đã chi 3.76M / ngân sách 5M</div>
+                  <div class="ph-progress">
+                    <div class="ph-progress-fill"></div>
+                  </div>
+                </div>
+                <div class="ph-quick">
+                  <div class="ph-qbtn q1"><i class="fas fa-utensils"></i> Ăn uống</div>
+                  <div class="ph-qbtn q2"><i class="fas fa-bus"></i> Di chuyển</div>
+                  <div class="ph-qbtn q3"><i class="fas fa-box"></i> Khác</div>
+                </div>
+                <div class="ph-txs">
+                  <div class="ph-tx-title"><i class="fas fa-history"></i> Giao dịch gần đây</div>
+                  <div class="ph-tx">
+                    <div class="ph-tx-ic"><i class="fas fa-utensils"></i></div>
+                    <div class="ph-tx-info">
+                      <div class="ph-tx-name">Cơm trưa</div>
+                      <div class="ph-tx-cat">Ăn uống</div>
+                    </div>
+                    <div class="ph-tx-amt red">−45k</div>
+                  </div>
+                  <div class="ph-tx">
+                    <div class="ph-tx-ic"><i class="fas fa-taxi"></i></div>
+                    <div class="ph-tx-info">
+                      <div class="ph-tx-name">Grab buổi sáng</div>
+                      <div class="ph-tx-cat">Di chuyển</div>
+                    </div>
+                    <div class="ph-tx-amt red">−28k</div>
+                  </div>
+                  <div class="ph-tx">
+                    <div class="ph-tx-ic"><i class="fas fa-money-bill-wave"></i></div>
+                    <div class="ph-tx-info">
+                      <div class="ph-tx-name">Lương part-time</div>
+                      <div class="ph-tx-cat">Thu nhập</div>
+                    </div>
+                    <div class="ph-tx-amt gre">+500k</div>
+                  </div>
+                </div>
+                <div class="ph-chart">
+                  <div class="ph-chart-title"><i class="fas fa-chart-line"></i> Chi tiêu 7 ngày</div>
+                  <div class="ph-bars">
+                    <div class="ph-bar" style="height:40%"></div>
+                    <div class="ph-bar" style="height:65%"></div>
+                    <div class="ph-bar" style="height:30%"></div>
+                    <div class="ph-bar" style="height:80%"></div>
+                    <div class="ph-bar" style="height:55%"></div>
+                    <div class="ph-bar a" style="height:90%"></div>
+                    <div class="ph-bar" style="height:20%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ WHY / PROBLEM ══════════════ -->
+  <section class="section bg-soft" id="why">
+    <div class="section-inner">
+      <div class="reveal" style="text-align:center;max-width:680px;margin:0 auto">
+        <div class="sec-badge"><i class="fas fa-exclamation-triangle"></i> Vấn đề cần giải quyết</div>
+        <h2 class="sec-title">Tại sao tiền cứ "bốc hơi" mà không biết đi đâu?</h2>
+        <p class="sec-desc" style="margin:0 auto">Không thiếu công cụ — nhưng tất cả đều quá phức tạp, không phù hợp với
+          cách sinh viên và người trẻ thực sự sống và chi tiêu mỗi ngày.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal d1">
+          <span class="why-emoji"><i class="fas fa-dizzy"></i></span>
+          <h3>App tài chính = phần mềm kế toán</h3>
+          <p>Money Lover, Excel, Notion đều yêu cầu quá nhiều bước cài đặt. Người dùng cảm thấy choáng ngợp và bỏ cuộc
+            sau vài ngày đầu.</p>
+          <span class="why-label"><i class="fas fa-chart-line"></i> Retention thấp</span>
+        </div>
+        <div class="why-card reveal d2">
+          <span class="why-emoji"><i class="fas fa-hourglass-half"></i></span>
+          <h3>Nhập liệu mất 30–60 giây mỗi lần</h3>
+          <p>Mở app → chọn loại → chọn danh mục → nhập số → ghi chú → lưu. Khi đang vội thì bỏ qua luôn — và mất dữ liệu
+            mãi mãi.</p>
+          <span class="why-label"><i class="fas fa-clock"></i> UX quá chậm</span>
+        </div>
+        <div class="why-card reveal d3">
+          <span class="why-emoji"><i class="fas fa-face-frown"></i></span>
+          <h3>Cuối tháng "âm tiền" không rõ lý do</h3>
+          <p>Không cảnh báo kịp thời, không thấy xu hướng. Đến khi biết mình đã vượt ngân sách thì đã quá trễ để thay
+            đổi hành vi.</p>
+          <span class="why-label"><i class="fas fa-chart-simple"></i> Mất kiểm soát</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SOLUTION 1: FAST INPUT ══════════════ -->
+  <section class="section" id="solution">
+    <div class="section-inner">
+      <div class="solution-wrap reveal">
+        <div class="sol-text">
+          <div class="sol-tag"><i class="fas fa-star"></i> Giải pháp 01</div>
+          <h2 class="sol-title">Nhập bằng câu nói tự nhiên — xong trong 10 giây.</h2>
+          <p class="sol-desc">Thay vì chọn từng ô form, bạn chỉ cần gõ như đang nhắn tin: <em>"phở 55k sáng nay"</em>.
+            PocketFlow tự phân tích số tiền, danh mục và thời gian nhờ NLP model nhỏ chạy ngay trên thiết bị.</p>
+          <ul class="sol-list">
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Không cần form</strong> — nhập tự nhiên bằng tiếng Việt</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Tự động phân loại</strong> — ăn uống, di chuyển, học phí...</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Phản hồi tức thì</strong> — model chạy offline, không cần mạng</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Dưới 10 giây</strong> từ lúc mở app đến lúc lưu xong</p>
+            </li>
+          </ul>
+        </div>
+        <div class="sol-visual">
+          <div class="nlp-input">
+            <i class="fas fa-keyboard"></i>
+            <span class="lbl">Nhập:</span>
+            <span class="nlp-typed" id="typed-text">grab xe đi học 28k sáng</span><span class="nlp-cursor"></span>
+          </div>
+          <div class="nlp-result">
+            <div class="nlp-res-ic"><i class="fas fa-bus"></i></div>
+            <div class="nlp-res-info">
+              <div class="nlp-res-name">Di chuyển · Grab</div>
+              <div class="nlp-res-cat"><i class="far fa-calendar-alt"></i> Hôm nay, 07:42 SA</div>
+            </div>
+            <div class="nlp-res-amt">− 28.000 ₫</div>
+          </div>
+          <div class="nlp-ok">
+            <div class="nlp-ok-dot"></div> <i class="fas fa-check-circle"></i> Đã lưu thành công trong 0.8 giây
+          </div>
+          <div class="nlp-examples">
+            <div class="nlp-ex-title"><i class="fas fa-lightbulb"></i> Ví dụ khác</div>
+            <div class="nlp-ex-row"><span class="nlp-ex-in"><i class="fas fa-mug-hot"></i> "cà phê 35k buổi
+                chiều"</span><span class="nlp-arr">→</span><span class="nlp-ex-out">Ăn uống · 35.000 ₫</span></div>
+            <div class="nlp-ex-row"><span class="nlp-ex-in"><i class="fas fa-home"></i> "tiền phòng tháng 6
+                1.8tr"</span><span class="nlp-arr">→</span><span class="nlp-ex-out">Nhà ở · 1.800.000 ₫</span></div>
+            <div class="nlp-ex-row"><span class="nlp-ex-in"><i class="fas fa-briefcase"></i> "lương hôm nay 3
+                củ"</span><span class="nlp-arr">→</span><span class="nlp-ex-out">Thu nhập · +3.000.000 ₫</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION 2: DASHBOARD -->
+  <section class="section bg-soft">
+    <div class="section-inner">
+      <div class="solution-wrap flip reveal">
+        <div class="sol-text">
+          <div class="sol-tag"><i class="fas fa-star"></i> Giải pháp 02</div>
+          <h2 class="sol-title">Dashboard tổng quan — mở ra là thấy ngay.</h2>
+          <p class="sol-desc">Không cần xuất báo cáo. Bạn thấy ngay tổng thu, tổng chi, còn lại bao nhiêu và xu hướng
+            đang thay đổi thế nào — chỉ từ màn hình chính.</p>
+          <ul class="sol-list">
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Tổng quan tháng</strong> — thu, chi, còn lại hiển thị rõ ràng</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Biểu đồ theo ngày</strong> — thấy ngày nào chi nhiều nhất</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Phân tích danh mục</strong> — biết tiền đang đi đâu nhiều nhất</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Xem nhanh giao dịch</strong> gần đây ngay màn hình chính</p>
+            </li>
+          </ul>
+        </div>
+        <div class="dash-visual">
+          <div class="dash-topbar">
+            <div class="dash-dot d-r"></div>
+            <div class="dash-dot d-y"></div>
+            <div class="dash-dot d-g"></div>
+            <span style="margin-left:8px;font-size:11px;color:#fff"><i class="fas fa-chart-pie"></i> Dashboard</span>
+          </div>
+          <div class="dash-body">
+            <div class="dash-row3">
+              <div class="dash-stat hl">
+                <div class="dash-stat-lbl"><i class="fas fa-wallet"></i> Còn lại</div>
+                <div class="dash-stat-val g">1.24M ₫</div>
+                <div class="dash-stat-chg chg-up"><i class="fas fa-arrow-up"></i> Tốt hơn T5</div>
+              </div>
+              <div class="dash-stat">
+                <div class="dash-stat-lbl"><i class="fas fa-shopping-cart"></i> Đã chi</div>
+                <div class="dash-stat-val">3.76M ₫</div>
+                <div class="dash-stat-chg chg-dn"><i class="fas fa-arrow-down"></i> −8% T5</div>
+              </div>
+              <div class="dash-stat">
+                <div class="dash-stat-lbl"><i class="fas fa-chart-line"></i> Ngân sách</div>
+                <div class="dash-stat-val">5.00M ₫</div>
+                <div class="dash-stat-chg" style="color:var(--muted)">75% dùng</div>
+              </div>
+            </div>
+            <div class="dash-chart">
+              <div class="dash-chart-ttl"><i class="fas fa-chart-bar"></i> Chi tiêu 10 ngày gần nhất</div>
+              <div class="dash-bars" id="dash-bars">
+                <div class="db" style="height:40%"></div>
+                <div class="db" style="height:55%"></div>
+                <div class="db" style="height:28%"></div>
+                <div class="db hi" style="height:88%"></div>
+                <div class="db" style="height:60%"></div>
+                <div class="db" style="height:42%"></div>
+                <div class="db" style="height:72%"></div>
+                <div class="db" style="height:35%"></div>
+                <div class="db" style="height:50%"></div>
+                <div class="db hi" style="height:94%"></div>
+              </div>
+            </div>
+            <div class="dash-cats">
+              <div class="dash-cat">
+                <div class="cat-dot" style="background:#00c97a"></div>
+                <div class="cat-name"><i class="fas fa-utensils"></i> Ăn uống</div>
+                <div class="cat-pct">42%</div>
+              </div>
+              <div class="dash-cat">
+                <div class="cat-dot" style="background:#3d70ff"></div>
+                <div class="cat-name"><i class="fas fa-car"></i> Di chuyển</div>
+                <div class="cat-pct">18%</div>
+              </div>
+              <div class="dash-cat">
+                <div class="cat-dot" style="background:#f5a623"></div>
+                <div class="cat-name"><i class="fas fa-graduation-cap"></i> Học phí</div>
+                <div class="cat-pct">25%</div>
+              </div>
+              <div class="dash-cat">
+                <div class="cat-dot" style="background:#ff4d6d"></div>
+                <div class="cat-name"><i class="fas fa-gamepad"></i> Giải trí</div>
+                <div class="cat-pct">15%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION 3: BUDGET -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="solution-wrap reveal">
+        <div class="sol-text">
+          <div class="sol-tag"><i class="fas fa-star"></i> Giải pháp 03</div>
+          <h2 class="sol-title">Đặt ngân sách — được cảnh báo trước khi "bể tiền".</h2>
+          <p class="sol-desc">Đặt mức chi tối đa cho từng danh mục. PocketFlow theo dõi liên tục và push notification
+            khi bạn sắp vượt — kịp lúc để điều chỉnh, không phải sau khi đã hết tiền.</p>
+          <ul class="sol-list">
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Ngân sách linh hoạt</strong> — đặt tổng tháng hoặc theo từng mục</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Cảnh báo 80%</strong> — thông báo trước khi vượt mức</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Visual progress bar</strong> — nhìn là hiểu ngay tình trạng</p>
+            </li>
+            <li class="sol-item">
+              <div class="sol-check"><i class="fas fa-check"></i></div>
+              <p><strong>Reset tự động</strong> vào đầu mỗi tháng mới</p>
+            </li>
+          </ul>
+        </div>
+        <div class="bdg-visual">
+          <div class="bdg-header">
+            <div class="bdg-title"><i class="fas fa-chart-pie"></i> Ngân sách tháng 6</div>
+            <div class="bdg-month"><i class="far fa-calendar"></i> Còn 12 ngày</div>
+          </div>
+          <div class="bdg-list">
+            <div class="bdg-item">
+              <div class="bdg-item-top">
+                <div class="bdg-name"><span><i class="fas fa-utensils"></i></span> Ăn uống</div>
+                <span class="bdg-badge b-ok"><i class="fas fa-check-circle"></i> Ổn ✓</span>
+              </div>
+              <div class="bdg-bar">
+                <div class="bdg-fill f-g" style="width:58%"></div>
+              </div>
+              <div class="bdg-nums"><span>1.160.000 ₫</span><span>2.000.000 ₫</span></div>
+            </div>
+            <div class="bdg-item">
+              <div class="bdg-item-top">
+                <div class="bdg-name"><span><i class="fas fa-bus"></i></span> Di chuyển</div>
+                <span class="bdg-badge b-warn"><i class="fas fa-exclamation-triangle"></i> ⚠ Sắp vượt</span>
+              </div>
+              <div class="bdg-bar">
+                <div class="bdg-fill f-a" style="width:84%"></div>
+              </div>
+              <div class="bdg-nums"><span>420.000 ₫</span><span>500.000 ₫</span></div>
+            </div>
+            <div class="bdg-item">
+              <div class="bdg-item-top">
+                <div class="bdg-name"><span><i class="fas fa-gamepad"></i></span> Giải trí</div>
+                <span class="bdg-badge b-over"><i class="fas fa-times-circle"></i> ✗ Đã vượt</span>
+              </div>
+              <div class="bdg-bar">
+                <div class="bdg-fill f-r" style="width:100%"></div>
+              </div>
+              <div class="bdg-nums"><span>380.000 ₫</span><span>300.000 ₫</span></div>
+            </div>
+            <div class="bdg-item">
+              <div class="bdg-item-top">
+                <div class="bdg-name"><span><i class="fas fa-book"></i></span> Học phí</div>
+                <span class="bdg-badge b-ok"><i class="fas fa-check-circle"></i> Ổn ✓</span>
+              </div>
+              <div class="bdg-bar">
+                <div class="bdg-fill f-g" style="width:35%"></div>
+              </div>
+              <div class="bdg-nums"><span>350.000 ₫</span><span>1.000.000 ₫</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FEATURES ══════════════ -->
+  <section class="section bg-soft" id="features">
+    <div class="section-inner">
+      <div class="sec-header-2col reveal">
+        <div>
+          <div class="sec-badge"><i class="fas fa-cube"></i> Tất cả tính năng</div>
+          <h2 class="sec-title">Mọi thứ bạn cần.<br />Không gì thừa.</h2>
+        </div>
+        <p class="sec-desc">PocketFlow tập trung vào 4 tính năng cốt lõi của MVP — được thiết kế để bạn thực sự dùng mỗi
+          ngày, không phải chỉ một lần rồi quên.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card big reveal">
+          <div>
+            <div class="feat-card-icon"><i class="fas fa-bolt"></i></div>
+            <h3>NLP Quicktype — Nhập tiếng Việt tự nhiên</h3>
+            <p>Công nghệ cốt lõi của PocketFlow. Gõ câu bình thường như nhắn tin — app tự nhận ra số tiền, danh mục,
+              thời gian. Không form, không chọn dropdown, không mất thời gian.</p>
+            <span class="feat-tag"><i class="fas fa-microchip"></i> MVP Core</span>
+          </div>
+          <div class="feat-big-num">01</div>
+        </div>
+        <div class="feat-card reveal d1">
+          <div class="feat-card-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>Dashboard Tổng quan</h3>
+          <p>Tổng thu, chi, còn lại và biểu đồ xu hướng — thấy ngay khi mở app. Theo ngày, tuần, tháng.</p>
+          <span class="feat-tag"><i class="fas fa-microchip"></i> MVP Core</span>
+        </div>
+        <div class="feat-card reveal d2">
+          <div class="feat-card-icon"><i class="fas fa-tags"></i></div>
+          <h3>Phân loại tự động</h3>
+          <p>App tự gán danh mục dựa trên nội dung bạn nhập. Chỉnh sửa lại nếu cần — không cần chọn mỗi lần.</p>
+          <span class="feat-tag"><i class="fas fa-microchip"></i> MVP Core</span>
+        </div>
+        <div class="feat-card reveal d3">
+          <div class="feat-card-icon"><i class="fas fa-bell"></i></div>
+          <h3>Cảnh báo Ngân sách</h3>
+          <p>Push notification khi đạt 80% ngân sách danh mục. Kịp thời điều chỉnh, không chờ đến cuối tháng.</p>
+          <span class="feat-tag"><i class="fas fa-microchip"></i> MVP Core</span>
+        </div>
+        <div class="feat-card reveal d1">
+          <div class="feat-card-icon"><i class="fas fa-sync-alt"></i></div>
+          <h3>Chi phí Định kỳ</h3>
+          <p>Nhắc tiền thuê phòng, điện nước, đăng ký dịch vụ hàng tháng. Không bao giờ quên nữa.</p>
+          <span class="feat-tag bonus"><i class="fas fa-gem"></i> Bonus</span>
+        </div>
+        <div class="feat-card reveal d2">
+          <div class="feat-card-icon"><i class="fas fa-users"></i></div>
+          <h3>Chia tiền Nhóm</h3>
+          <p>Tính tiền ăn chung, tiền phòng với bạn cùng nhà. Biết ngay ai nợ bao nhiêu.</p>
+          <span class="feat-tag bonus"><i class="fas fa-gem"></i> Bonus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SCREENS / DESIGN SHOWCASE ══════════════ -->
+  <section class="screens-section" id="screens">
+    <div class="screens-inner">
+      <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:40px;margin-bottom:0">
+        <div>
+          <div class="sec-badge"><i class="fas fa-palette"></i> Thiết kế UI</div>
+          <h2 class="sec-title">Giao diện được thiết kế<br />có chủ đích.</h2>
+        </div>
+        <p class="sec-desc">Mỗi màn hình trong PocketFlow đều tuân theo design system nhất quán — typography, màu sắc,
+          spacing, component đều có quy tắc rõ ràng.</p>
+      </div>
+      <div class="screens-grid reveal">
+        <div class="screen-card">
+          <div class="screen-preview">
+            <div class="sp-top"><i class="fas fa-hand-peace"></i> Onboarding</div>
+            <div class="sp-body">
+              <div style="text-align:center;padding:16px 0">
+                <div
+                  style="width:60px;height:60px;background:linear-gradient(135deg,#00c97a,#00a062);border-radius:18px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:28px">
+                  <i class="fas fa-wallet"></i></div>
+                <div style="height:10px;background:var(--border);border-radius:5px;width:80%;margin:0 auto 8px"></div>
+                <div style="height:8px;background:var(--border);border-radius:4px;width:60%;margin:0 auto"></div>
+              </div>
+              <div style="height:36px;background:#00c97a;border-radius:10px;margin-top:auto"></div>
+            </div>
+          </div>
+          <div class="screen-info">
+            <div class="screen-name">Onboarding</div>
+            <div class="screen-desc">Giới thiệu app và thiết lập ngân sách ban đầu</div>
+          </div>
+        </div>
+        <div class="screen-card">
+          <div class="screen-preview">
+            <div class="sp-top"><i class="fas fa-chart-line"></i> Dashboard</div>
+            <div class="sp-body">
+              <div
+                style="height:44px;background:linear-gradient(135deg,#00c97a,#00a062);border-radius:10px;margin-bottom:4px">
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
+                <div style="height:28px;background:var(--border);border-radius:8px"></div>
+                <div style="height:28px;background:var(--border);border-radius:8px"></div>
+              </div>
+              <div
+                style="height:50px;background:#fff;border-radius:10px;padding:8px;display:flex;align-items:flex-end;gap:3px">
+                <div class="sp-barb" style="height:40%"></div>
+                <div class="sp-barb" style="height:65%"></div>
+                <div class="sp-barb hi" style="height:90%"></div>
+                <div class="sp-barb" style="height:50%"></div>
+                <div class="sp-barb" style="height:30%"></div>
+                <div class="sp-barb" style="height:75%"></div>
+                <div class="sp-barb" style="height:20%"></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:3px">
+                <div style="height:20px;background:#fff;border-radius:7px"></div>
+                <div style="height:20px;background:#fff;border-radius:7px"></div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-info">
+            <div class="screen-name">Dashboard</div>
+            <div class="screen-desc">Tổng quan chi tiêu, biểu đồ và giao dịch gần nhất</div>
+          </div>
+        </div>
+        <div class="screen-card">
+          <div class="screen-preview">
+            <div class="sp-top"><i class="fas fa-keyboard"></i> Nhập giao dịch</div>
+            <div class="sp-body">
+              <div
+                style="height:32px;background:#fff;border:1.5px solid #00c97a;border-radius:9px;padding:0 8px;display:flex;align-items:center">
+                <div style="width:60%;height:7px;background:var(--navy);border-radius:4px;opacity:.3"></div>
+                <div style="width:2px;height:14px;background:#00c97a;border-radius:2px;margin-left:4px"></div>
+              </div>
+              <div
+                style="height:44px;background:#e8faf3;border:1px solid #b3f0d4;border-radius:10px;display:flex;align-items:center;gap:8px;padding:0 10px">
+                <div
+                  style="width:28px;height:28px;background:#fff;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px">
+                  <i class="fas fa-bus"></i></div>
+                <div style="flex:1">
+                  <div
+                    style="height:7px;background:var(--navy);border-radius:4px;opacity:.5;margin-bottom:4px;width:70%">
+                  </div>
+                  <div style="height:6px;background:var(--muted);border-radius:3px;opacity:.3;width:50%"></div>
+                </div>
+                <div style="height:9px;background:var(--danger);border-radius:4px;opacity:.7;width:30px"></div>
+              </div>
+              <div style="height:28px;background:#00c97a;border-radius:9px;margin-top:4px"></div>
+              <div style="display:flex;gap:6px;margin-top:4px">
+                <div style="flex:1;height:22px;background:#fff;border-radius:8px;border:1px solid var(--border)"></div>
+                <div style="flex:1;height:22px;background:#fff;border-radius:8px;border:1px solid var(--border)"></div>
+                <div style="flex:1;height:22px;background:#fff;border-radius:8px;border:1px solid var(--border)"></div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-info">
+            <div class="screen-name">Nhập giao dịch</div>
+            <div class="screen-desc">Quick input NLP — nhập câu tự nhiên, app tự hiểu</div>
+          </div>
+        </div>
+        <div class="screen-card">
+          <div class="screen-preview">
+            <div class="sp-top"><i class="fas fa-chart-pie"></i> Ngân sách</div>
+            <div class="sp-body">
+              <div style="display:flex;flex-direction:column;gap:6px">
+                <div style="background:#fff;border-radius:9px;padding:8px">
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                    <div style="height:7px;width:50%;background:var(--navy);border-radius:4px;opacity:.5"></div>
+                    <div style="height:7px;width:20%;background:#00c97a;border-radius:4px;opacity:.7"></div>
+                  </div>
+                  <div style="height:4px;background:var(--border);border-radius:4px;overflow:hidden">
+                    <div style="width:58%;height:100%;background:#00c97a;border-radius:4px"></div>
+                  </div>
+                </div>
+                <div style="background:#fff;border-radius:9px;padding:8px">
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                    <div style="height:7px;width:50%;background:var(--navy);border-radius:4px;opacity:.5"></div>
+                    <div style="height:7px;width:20%;background:#f5a623;border-radius:4px;opacity:.7"></div>
+                  </div>
+                  <div style="height:4px;background:var(--border);border-radius:4px;overflow:hidden">
+                    <div style="width:84%;height:100%;background:#f5a623;border-radius:4px"></div>
+                  </div>
+                </div>
+                <div style="background:#fff;border-radius:9px;padding:8px">
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px">
+                    <div style="height:7px;width:50%;background:var(--navy);border-radius:4px;opacity:.5"></div>
+                    <div style="height:7px;width:20%;background:#ff4d6d;border-radius:4px;opacity:.7"></div>
+                  </div>
+                  <div style="height:4px;background:var(--border);border-radius:4px;overflow:hidden">
+                    <div style="width:100%;height:100%;background:#ff4d6d;border-radius:4px"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-info">
+            <div class="screen-name">Ngân sách</div>
+            <div class="screen-desc">Theo dõi ngân sách và cảnh báo khi sắp vượt mức</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Design System preview -->
+      <div style="margin-top:80px" class="reveal">
+        <div class="sec-badge" style="margin-bottom:16px"><i class="fas fa-drafting-compass"></i> Design System</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:0;align-items:end">
+          <h2 class="sec-title" style="color:#fff;margin-bottom:0">Visual identity nhất quán<br />& có chủ đích.</h2>
+          <p class="sec-desc">Mọi quyết định thiết kế đều phản ánh giá trị cốt lõi: đơn giản, thân thiện, không gây lo
+            lắng. <a href="#download" style="color:var(--green);font-weight:600">Xem đầy đủ trên Figma <i
+                class="fas fa-arrow-right"></i></a></p>
+        </div>
+      </div>
+      <div class="ds-grid reveal" style="margin-top:40px">
+        <div class="ds-card" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)">
+          <div class="ds-card-title" style="color:rgba(255,255,255,.4);border-color:rgba(255,255,255,.08)"><i
+              class="fas fa-palette"></i> Color Palette</div>
+          <div class="color-list">
+            <div class="color-row">
+              <div class="color-swatch" style="background:#00c97a"></div>
+              <div class="color-info">
+                <div class="color-name" style="color:#fff">Mint Primary</div>
+                <div class="color-hex" style="color:rgba(255,255,255,.4)">#00c97a</div>
+              </div>
+            </div>
+            <div class="color-row">
+              <div class="color-swatch" style="background:#00a062"></div>
+              <div class="color-info">
+                <div class="color-name" style="color:#fff">Mint Dark</div>
+                <div class="color-hex" style="color:rgba(255,255,255,.4)">#00a062</div>
+              </div>
+            </div>
+            <div class="color-row">
+              <div class="color-swatch" style="background:#1a1f36"></div>
+              <div class="color-info">
+                <div class="color-name" style="color:#fff">Navy Text</div>
+                <div class="color-hex" style="color:rgba(255,255,255,.4)">#1a1f36</div>
+              </div>
+            </div>
+            <div class="color-row">
+              <div class="color-swatch" style="background:#f7f9fc;border:1px solid rgba(255,255,255,.15)"></div>
+              <div class="color-info">
+                <div class="color-name" style="color:#fff">Background</div>
+                <div class="color-hex" style="color:rgba(255,255,255,.4)">#f7f9fc</div>
+              </div>
+            </div>
+            <div class="color-row">
+              <div class="color-swatch" style="background:#ff4d6d"></div>
+              <div class="color-info">
+                <div class="color-name" style="color:#fff">Danger</div>
+                <div class="color-hex" style="color:rgba(255,255,255,.4)">#ff4d6d</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ds-card" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)">
+          <div class="ds-card-title" style="color:rgba(255,255,255,.4);border-color:rgba(255,255,255,.08)"><i
+              class="fas fa-font"></i> Typography · Plus Jakarta Sans</div>
+          <div class="type-list">
+            <div>
+              <div class="type-sample-lbl" style="color:rgba(255,255,255,.3)">Display 800</div>
+              <div class="type-h1" style="color:#fff">PocketFlow</div>
+            </div>
+            <div>
+              <div class="type-sample-lbl" style="color:rgba(255,255,255,.3)">Heading 700</div>
+              <div class="type-h2" style="color:#fff">Tổng quan tháng 6</div>
+            </div>
+            <div>
+              <div class="type-sample-lbl" style="color:rgba(255,255,255,.3)">Body 400</div>
+              <div class="type-body" style="color:rgba(255,255,255,.6)">Ghi chép chi tiêu hàng ngày một cách nhẹ nhàng.
+              </div>
+            </div>
+            <div>
+              <div class="type-sample-lbl" style="color:rgba(255,255,255,.3)">Caption 400</div>
+              <div class="type-caption" style="color:rgba(255,255,255,.4)">Ăn uống · Hôm nay 07:42 SA</div>
+            </div>
+          </div>
+        </div>
+        <div class="ds-card" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)">
+          <div class="ds-card-title" style="color:rgba(255,255,255,.4);border-color:rgba(255,255,255,.08)"><i
+              class="fas fa-icons"></i> Iconography & Spacing</div>
+          <div class="icon-grid" style="margin-bottom:20px">
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-utensils"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-bus"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-home"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-book"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-gamepad"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-mug-hot"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-pills"></i></div>
+            <div class="ic-box" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1)"><i
+                class="fas fa-plane"></i></div>
+          </div>
+          <div class="ds-card-title"
+            style="color:rgba(255,255,255,.4);border-color:rgba(255,255,255,.08);margin-top:16px"><i
+              class="fas fa-border-all"></i> Border Radius</div>
+          <div class="radius-row">
+            <div>
+              <div class="radius-box"
+                style="width:24px;height:24px;border-radius:4px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">4px</div>
+            </div>
+            <div>
+              <div class="radius-box"
+                style="width:32px;height:32px;border-radius:8px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">8px</div>
+            </div>
+            <div>
+              <div class="radius-box"
+                style="width:40px;height:40px;border-radius:12px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">12px</div>
+            </div>
+            <div>
+              <div class="radius-box"
+                style="width:48px;height:48px;border-radius:16px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">16px</div>
+            </div>
+            <div>
+              <div class="radius-box"
+                style="width:52px;height:52px;border-radius:24px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">24px</div>
+            </div>
+            <div>
+              <div class="radius-box"
+                style="width:44px;height:44px;border-radius:99px;background:rgba(0,201,122,.15);border-color:rgba(0,201,122,.3)">
+              </div>
+              <div style="font-size:.65rem;color:rgba(255,255,255,.4);margin-top:4px">pill</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ DOWNLOAD / CTA ══════════════ -->
+  <section class="download-section" id="download">
+    <div class="download-inner">
+      <div class="reveal">
+        <div class="sec-badge"><i class="fas fa-eye"></i> Xem thiết kế</div>
+        <h2 class="dl-title">Khám phá toàn bộ<br />thiết kế PocketFlow.</h2>
+        <p class="dl-desc">Prototype Figma tương tác đầy đủ và case study thiết kế chi tiết trên Behance — từ user
+          research, interaction flow đến UI hoàn chỉnh.</p>
+        <div class="dl-btns">
+          <a href="https://figma.com" target="_blank" class="btn-dl">
+            <div class="btn-dl-icon">
+              <i class="fab fa-figma"></i>
+            </div>
+            <div class="btn-dl-text">
+              <div class="sub">Xem thiết kế trên</div>
+              <div class="main">Figma Prototype</div>
+            </div>
+            <div class="btn-dl-arr"><i class="fas fa-arrow-right"></i></div>
+          </a>
+          <a href="https://behance.net" target="_blank" class="btn-dl">
+            <div class="btn-dl-icon">
+              <i class="fab fa-behance"></i>
+            </div>
+            <div class="btn-dl-text">
+              <div class="sub">Đọc case study trên</div>
+              <div class="main">Behance</div>
+            </div>
+            <div class="btn-dl-arr"><i class="fas fa-arrow-right"></i></div>
+          </a>
+        </div>
+        <div class="dl-trust">
+          <div class="dl-trust-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="dl-trust-text">Dự án <strong>Mobile Dev · Topic 4</strong> · Đại học Bách Khoa TP.HCM · 2025</div>
+        </div>
+      </div>
+      <div class="dl-visual">
+        <div class="dl-fc fc1">
+          <div class="dl-fc-icon"><i class="fas fa-bolt"></i></div>
+          <div>
+            <div class="dl-fc-num">&lt; 10s</div>
+            <div class="dl-fc-lbl">mỗi giao dịch</div>
+          </div>
+        </div>
+        <div class="dl-fc fc2">
+          <div class="dl-fc-icon"><i class="fas fa-chart-simple"></i></div>
+          <div>
+            <div class="dl-fc-num">4 screens</div>
+            <div class="dl-fc-lbl">MVP cốt lõi</div>
+          </div>
+        </div>
+        <div class="dl-phone">
+          <div class="dl-phone-screen">
+            <div class="dl-notch"></div>
+            <div class="dl-screen-body">
+              <div class="dl-s-header"><i class="far fa-calendar-alt"></i> Tháng 6 · 2025 <i
+                  class="fas fa-hand-peace"></i></div>
+              <div class="dl-s-bal">
+                <div class="dl-s-bal-lbl"><i class="fas fa-coins"></i> Còn lại tháng này</div>
+                <div class="dl-s-bal-val">1.240.000 ₫</div>
+                <div class="dl-s-prog">
+                  <div class="dl-s-prog-fill"></div>
+                </div>
+              </div>
+              <div class="dl-s-list">
+                <div class="dl-s-tx">
+                  <div class="dl-s-tx-ic"><i class="fas fa-utensils"></i></div>
+                  <div class="dl-s-tx-name">Cơm trưa</div>
+                  <div class="dl-s-tx-amt red" style="font-size:8px;font-weight:700">−40k</div>
+                </div>
+                <div class="dl-s-tx">
+                  <div class="dl-s-tx-ic"><i class="fas fa-taxi"></i></div>
+                  <div class="dl-s-tx-name">Grab sáng</div>
+                  <div class="dl-s-tx-amt red" style="font-size:8px;font-weight:700">−28k</div>
+                </div>
+                <div class="dl-s-tx">
+                  <div class="dl-s-tx-ic"><i class="fas fa-money-bill-wave"></i></div>
+                  <div class="dl-s-tx-name">Lương PT</div>
+                  <div class="dl-s-tx-amt gre" style="font-size:8px;font-weight:700">+500k</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand">
+            <div class="brand-ic"><i class="fas fa-wallet"></i></div>
+            PocketFlow
+          </div>
+          <p>Ứng dụng quản lý chi tiêu tối giản dành cho sinh viên và người lao động trẻ. Ghi chép nhanh, kiểm soát
+            thông minh, sống nhẹ nhàng hơn.</p>
+          <div class="social-links">
+            <a class="soc-btn" href="#"><i class="fab fa-facebook-f"></i></a>
+            <a class="soc-btn" href="#"><i class="fab fa-instagram"></i></a>
+            <a class="soc-btn" href="#"><i class="fab fa-github"></i></a>
+            <a class="soc-btn" href="#"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4><i class="fas fa-link"></i> Đường dẫn</h4>
+          <ul>
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#why">Vấn đề</a></li>
+            <li><a href="#solution">Giải pháp</a></li>
+            <li><a href="#features">Tính năng</a></li>
+            <li><a href="#screens">Thiết kế</a></li>
+            <li><a href="#download">Prototype</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><i class="fas fa-folder-open"></i> Tài nguyên</h4>
+          <ul>
+            <li><a href="https://figma.com" target="_blank"><i class="fab fa-figma"></i> Figma Prototype</a></li>
+            <li><a href="https://behance.net" target="_blank"><i class="fab fa-behance"></i> Behance Case Study</a></li>
+            <li><a href="#"><i class="fab fa-github"></i> GitHub Repo</a></li>
+            <li><a href="#"><i class="fas fa-palette"></i> Design System</a></li>
+            <li><a href="#"><i class="fas fa-project-diagram"></i> Interaction Flow</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4><i class="fas fa-address-card"></i> Liên lạc</h4>
+          <p><span class="icon"><i class="fas fa-map-marker-alt"></i></span> Trường ĐH Bách Khoa – ĐHQG TP. Hồ Chí Minh
+          </p>
+          <p><span class="icon"><i class="fas fa-envelope"></i></span> <a href="mailto:team@pocketflow.app"
+              style="color:var(--green)">team@pocketflow.app</a></p>
+          <p><span class="icon"><i class="fas fa-mobile-alt"></i></span> Dự án Mobile Dev · Topic 4</p>
+          <p><span class="icon"><i class="fas fa-globe"></i></span> <a href="#"
+              style="color:rgba(255,255,255,.4)">pocketflow.github.io</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p><i class="far fa-copyright"></i> 2025 PocketFlow. Mọi quyền về thiết kế thuộc về nhóm Mobile Dev.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Chính sách</a>
+          <a href="#">Điều khoản</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <a href="#home" class="back-top" id="backTop"><i class="fas fa-arrow-up"></i></a>
+
+  <script>
+    // Preloader
+    window.addEventListener('load', () => {
+      setTimeout(() => document.getElementById('preloader').classList.add('done'), 600);
+    });
+
+    // Navbar scroll
+    const nav = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+      document.getElementById('backTop').classList.toggle('show', window.scrollY > 300);
+    });
+
+    // Mobile menu
+    document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileMenu').classList.add('open'));
+    document.getElementById('mobileClose').addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+    document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open')));
+
+    // Scroll reveal
+    const obs = new IntersectionObserver(e => {e.forEach(x => {if (x.isIntersecting) {x.target.classList.add('visible'); obs.unobserve(x.target);} });}, {threshold: 0.1});
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    // Active nav
+    const sections = document.querySelectorAll('section[id]');
+    const navAs = document.querySelectorAll('.nav-links a');
+    const secObs = new IntersectionObserver(e => {e.forEach(x => {if (x.isIntersecting) navAs.forEach(a => {a.classList.toggle('active', a.getAttribute('href') === '#' + x.target.id);});});}, {threshold: 0.4});
+    sections.forEach(s => secObs.observe(s));
+
+    // Animate bars
+    const barObs = new IntersectionObserver(e => {e.forEach(x => {if (x.isIntersecting) {x.target.querySelectorAll('.db,.ph-bar').forEach((b, i) => {const h = b.style.height; b.style.height = '0'; setTimeout(() => {b.style.transition = 'height .5s cubic-bezier(.22,1,.36,1)'; b.style.height = h;}, i * 50 + 100);}); barObs.unobserve(x.target);} });}, {threshold: 0.3});
+    document.querySelectorAll('.dash-bars,.ph-bars').forEach(el => barObs.observe(el));
+
+    // Typing animation
+    const phrases = ['grab xe đi học 28k sáng', 'cà phê iced 35k chiều', 'phở gà 55k trưa nay', 'ăn tối KFC 120k nhóm bạn', 'tiền phòng tháng 6 1.8tr', 'mua sách lập trình 180k'];
+    let ti = 0, ci = 0, del = false, paused = false;
+    const el = document.getElementById('typed-text');
+    if (el) {
+      setInterval(() => {
+        if (paused) return;
+        const t = phrases[ti];
+        if (!del) {el.textContent = t.slice(0, ++ci); if (ci === t.length) {del = true; paused = true; setTimeout(() => {paused = false;}, 1600);} }
+        else {el.textContent = t.slice(0, --ci); if (ci === 0) {del = false; ti = (ti + 1) % phrases.length;} }
+      }, del ? 35 : 72);
+    }
+  </script>
+</body>
+
+</html>
